@@ -1,0 +1,22 @@
+{
+  "name": "Címbalo",
+  "short_name": "Címbalo",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F8F4",
+  "theme_color": "#153D30",
+  "icons": [
+    {
+      "src": "/cimbalo-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/cimbalo-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

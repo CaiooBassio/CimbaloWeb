@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.expo-shared/
+.env*
+!.env.example
+android/
+ios/
+dist/
+.idea/
+
+.wrangler/
