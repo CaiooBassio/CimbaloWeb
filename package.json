@@ -11,7 +11,8 @@
     "postinstall": "node scripts/fix-android-gradle.cjs",
     "web:build": "expo export --platform web && node scripts/prepare-web.cjs",
     "web:serve": "expo serve",
-    "web:deploy": "npx wrangler deploy"
+    "web:deploy": "npm run web:build && npx wrangler deploy",
+    "build": "npm run web:build"
   },
   "dependencies": {
     "@expo/metro-runtime": "~56.0.21",

@@ -11,15 +11,24 @@ Versão para navegador do Címbalo, desenvolvida com React Native Web e Expo. O 
 
 Também é possível usar `npx expo start --web` durante o desenvolvimento.
 
+## Publicar no Cloudflare Pages
+
+Crie um projeto do tipo Pages e conecte este repositório. Use a branch main,
+o preset None, o comando de build npm run build e a pasta de saída dist.
+Configure as variáveis EXPO_PUBLIC_SUPABASE_URL e
+EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY no ambiente de build antes da publicação.
+O arquivo wrangler.jsonc é destinado ao Workers. O Pages usa as configurações
+de build do painel.
+
 ## Publicar no Cloudflare Workers
 
 A configuração `wrangler.jsonc` aponta para os arquivos estáticos em `dist/`.
 
 - Ao conectar este repositório em Workers Builds, configure as variáveis de build `EXPO_PUBLIC_SUPABASE_URL` e `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` com os valores públicos do projeto.
-- Comando de build: `npm run web:build`.
+- Comando de build: `npm run build`.
 - Comando de publicação: `npx wrangler deploy`.
 
-Para publicação local, execute `npx wrangler login`, `npm run web:build` e `npm run web:deploy`.
+Para publicação local, execute `npx wrangler login` e `npm run web:deploy`. O segundo comando compila antes de publicar.
 
 No iPhone, abra o endereço HTTPS no Safari e use Compartilhar → Adicionar à Tela de Início.
 
